@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <title>Садақ Ату | Уйірмесі</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/icomoon/style.css">
+  <link rel="stylesheet" href="css/bootstrap/bootstrap.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="css/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    :root {
+      --sadaq-green: #123d20;
+      --sadaq-green-2: #0d2b19;
+      --sadaq-yellow: #ffd51d;
+      --sadaq-red: #d8392f;
+      --sadaq-ink: #101820;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--sadaq-ink);
+      color: rgba(255, 255, 255, .72);
+      font-family: "Montserrat", Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .site-wrap {
+      overflow-x: hidden;
+    }
+
+    .site-navbar {
+      background: rgba(10, 26, 15, .72);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand-mark {
+      color: var(--sadaq-yellow);
+      font-weight: 900;
+      font-size: 26px;
+      letter-spacing: 0;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .brand-mark span {
+      display: block;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      margin-top: 6px;
+      opacity: .78;
+    }
+
+    .site-menu .nav-link {
+      color: rgba(255, 255, 255, .86) !important;
+      font-weight: 700;
+    }
+
+    .site-menu .nav-link:hover,
+    .site-menu .active .nav-link {
+      color: var(--sadaq-yellow) !important;
+    }
+
+    .hero {
+      height: auto;
+      min-height: 760px;
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+    }
+
+    .hero:before {
+      background: linear-gradient(90deg, rgba(10, 31, 17, .96) 0%, rgba(10, 31, 17, .72) 45%, rgba(10, 31, 17, .38) 100%);
+      opacity: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 8vw, 104px);
+      font-weight: 900;
+      line-height: .9;
+      text-transform: uppercase;
+    }
+
+    .hero-row {
+      height: auto !important;
+      min-height: 760px;
+    }
+
+    .hero-copy {
+      padding-top: 90px;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, .84);
+      font-size: 18px;
+      max-width: 620px;
+    }
+
+    .eyebrow {
+      color: var(--sadaq-yellow);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+
+    .btn-primary {
+      background: var(--sadaq-yellow);
+      border-color: var(--sadaq-yellow);
+      color: #162014;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      border-color: var(--sadaq-yellow);
+      color: var(--sadaq-yellow);
+    }
+
+    .btn-outline-light:hover {
+      color: #162014;
+    }
+
+    .stat-strip {
+      margin-top: -70px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .stat-box {
+      background: var(--sadaq-yellow);
+      color: #14210f;
+      padding: 28px 18px;
+      text-align: center;
+      min-height: 140px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 36px;
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .stat-box span {
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .section-dark {
+      background: #151c21;
+    }
+
+    .section-green {
+      background: linear-gradient(135deg, var(--sadaq-green) 0%, var(--sadaq-green-2) 100%);
+    }
+
+    .title-section .heading {
+      border-left-color: var(--sadaq-yellow);
+      text-transform: uppercase;
+    }
+
+    .feature-card,
+    .program-card,
+    .price-card {
+      background: rgba(255, 255, 255, .06);
+      border: 1px solid rgba(255, 255, 255, .1);
+      height: 100%;
+      padding: 28px;
+    }
+
+    .feature-card h3,
+    .program-card h3,
+    .price-card h3 {
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .feature-icon {
+      width: 54px;
+      height: 54px;
+      background: var(--sadaq-yellow);
+      color: #152311;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .poster-img {
+      width: 100%;
+      max-height: 680px;
+      object-fit: contain;
+      background: rgba(0, 0, 0, .2);
+    }
+
+    .schedule-table {
+      color: rgba(255, 255, 255, .82);
+    }
+
+    .schedule-table td,
+    .schedule-table th {
+      border-color: rgba(255, 255, 255, .12);
+      vertical-align: middle;
+    }
+
+    .schedule-table th {
+      color: var(--sadaq-yellow);
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0;
+    }
+
+    .contact-band {
+      background: var(--sadaq-yellow);
+      color: #152311;
+    }
+
+    .contact-band h2,
+    .contact-band h3 {
+      color: #152311;
+      font-weight: 900;
+    }
+
+    .footer-section {
+      padding: 40px 0;
+      background: #0c1215;
+    }
+
+    @media (max-width: 767.98px) {
+      .hero {
+        min-height: 680px;
+        background-position: 63% center;
+      }
+
+      .hero-row {
+        min-height: 680px;
+      }
+
+      .hero h1 {
+        font-size: 44px;
+        line-height: .95;
+        max-width: 340px;
+        overflow-wrap: anywhere;
+      }
+
+      .hero-copy {
+        padding-top: 56px;
+      }
+
+      .hero p {
+        font-size: 17px;
+        max-width: 340px;
+      }
+
+      .hero .eyebrow {
+        font-size: 11px;
+        max-width: 320px;
+      }
+
+      .stat-strip {
+        margin-top: 0;
+        max-width: 100vw;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      .stat-strip .col-6 {
+        flex: 0 0 50vw;
+        max-width: 50vw;
+      }
+
+      .stat-box {
+        min-height: 124px;
+        padding: 22px 10px;
+      }
+
+      .stat-box strong {
+        font-size: 30px;
+      }
+
+      .stat-box span {
+        font-size: 10px;
+      }
+
+      .gallery-img {
+        height: 260px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="site-wrap">
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icon-close2 js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <header class="site-navbar py-3 site-navbar-target" role="banner">
+      <div class="container">
+        <div class="d-flex align-items-center">
+          <a href="index.html" class="brand-mark">Садақ Ату<span>дәстүрлі садақ мектебі</span></a>
+          <div class="ml-auto">
+            <nav class="site-navigation position-relative text-right" role="navigation">
+              <ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+                <li class="active"><a href="#home" class="nav-link">Басты бет</a></li>
+                <li><a href="#about" class="nav-link">Үйірме</a></li>
+                <li><a href="#programs" class="nav-link">Бағдарлама</a></li>
+                <li><a href="#gallery" class="nav-link">Фото</a></li>
+                <li><a href="#contact" class="nav-link">Байланыс</a></li>
+              </ul>
+            </nav>
+            <a href="#" class="d-inline-block d-lg-none site-menu-toggle js-menu-toggle text-white float-right">
+              <span class="icon-menu h3 text-white"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="home" class="hero overlay" style="background-image: url('images/sadaq/hero.jpg');">
+      <div class="container">
+        <div class="row align-items-center hero-row">
+          <div class="col-lg-7 hero-copy">
+            <div class="eyebrow mb-3">7-17 жас аралығындағы балаларға арналған</div>
+            <h1 class="text-white mb-4">Садақ Ату Үйірмесі</h1>
+            <p class="mb-4">Дәстүрлі қазақ садағын үйренетін, денені шынықтырып, көз дәлдігін, сабырды және мінезді қалыптастыратын заманауи спорттық орта.</p>
+            <p>
+              <a href="#contact" class="btn btn-primary py-3 px-4 mr-3">Жазылу</a>
+              <a href="#programs" class="btn btn-outline-light py-3 px-4">Бағдарлама</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container stat-strip">
+      <div class="row no-gutters">
+        <div class="col-md-3 col-6">
+          <div class="stat-box"><strong>7-17</strong><span>жас қабылданады</span></div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-box" style="background:#fff;"><strong>3</strong><span>деңгейлік оқу</span></div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-box"><strong>12</strong><span>адамдық топ</span></div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-box" style="background:#fff;"><strong>2</strong><span>сынақ сабағы</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" class="site-section section-dark">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-5 mb-lg-0">
+            <img src="images/sadaq/poster.png" alt="Садақ ату үйірмесінің афишасы" class="poster-img">
+          </div>
+          <div class="col-lg-5 ml-auto">
+            <div class="title-section mb-4">
+              <h2 class="heading">Үйірме туралы</h2>
+            </div>
+            <p>Садақ Ату үйірмесі жаңадан бастаушыларға ыңғайлы форматта құрылған. Балалар қауіпсіздік ережесін, дұрыс тұрысты, нысанаға көздеуді және дәстүрлі садақпен жұмыс істеудің негізгі техникасын меңгереді.</p>
+            <p>Сабақтарда жарыс элементтері, командалық тапсырмалар және жеке прогресс күнделігі қолданылады. Әр оқушы өз деңгейіне қарай жаттығады, сондықтан ұлдар мен қыздарға бірдей қолайлы.</p>
+            <div class="row mt-4">
+              <div class="col-sm-6 mb-3"><strong class="text-white">Мекенжай:</strong><br>Жібек жолы, 166</div>
+              <div class="col-sm-6 mb-3"><strong class="text-white">Телефон:</strong><br>8 777 277 4364</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-section section-green">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 title-section mb-4">
+            <h2 class="heading">Неге бізді таңдайды?</h2>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-4">
+            <div class="feature-card">
+              <span class="feature-icon icon-shield"></span>
+              <h3>Қауіпсіз орта</h3>
+              <p>Әр сабақ нұсқаулықтан басталады, құралдар жасқа қарай таңдалады.</p>
+            </div>
+          </div>
+          <div class="col-md-3 mb-4">
+            <div class="feature-card">
+              <span class="feature-icon icon-bullhorn"></span>
+              <h3>Кәсіби бапкер</h3>
+              <p>Техника, тәртіп және дұрыс тыныс бір жүйемен үйретіледі.</p>
+            </div>
+          </div>
+          <div class="col-md-3 mb-4">
+            <div class="feature-card">
+              <span class="feature-icon icon-users"></span>
+              <h3>Жылы атмосфера</h3>
+              <p>Балалар өзара қолдау көрсетіп, сенімді қадаммен дамиды.</p>
+            </div>
+          </div>
+          <div class="col-md-3 mb-4">
+            <div class="feature-card">
+              <span class="feature-icon icon-trophy"></span>
+              <h3>Шағын турнирлер</h3>
+              <p>Ай сайын ішкі жарыс өткізіліп, нәтиже көрнекі бағаланады.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="site-section section-dark">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 title-section mb-4">
+            <h2 class="heading">Бағдарламалар</h2>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <div class="program-card">
+              <div class="eyebrow mb-2">Бастапқы деңгей</div>
+              <h3>Алғашқы жебе</h3>
+              <p>Дұрыс тұрыс, садақты ұстау, көздеу сызығы және қауіпсіздік мәдениеті. Жаңадан келгендерге арналған.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="program-card">
+              <div class="eyebrow mb-2">Орта деңгей</div>
+              <h3>Дәлдік мектебі</h3>
+              <p>Нысана қашықтығын арттыру, тыныс пен ырғақты бақылау, сериямен ату техникасы.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="program-card">
+              <div class="eyebrow mb-2">Жарыс тобы</div>
+              <h3>Мерген бағыты</h3>
+              <p>Мини-турнирлерге дайындық, жеке нәтиже картасы және сахналық дәстүрлі ату элементтері.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <div class="col-lg-7 mb-4">
+            <table class="table schedule-table">
+              <thead>
+                <tr>
+                  <th>Күн</th>
+                  <th>Уақыт</th>
+                  <th>Топ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Дүйсенбі / Сәрсенбі</td>
+                  <td>16:00 - 17:30</td>
+                  <td>7-11 жас</td>
+                </tr>
+                <tr>
+                  <td>Сейсенбі / Бейсенбі</td>
+                  <td>18:00 - 19:30</td>
+                  <td>12-17 жас</td>
+                </tr>
+                <tr>
+                  <td>Сенбі</td>
+                  <td>11:00 - 13:00</td>
+                  <td>Ашық жаттығу</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="col-lg-5 mb-4">
+            <div class="price-card">
+              <div class="eyebrow mb-2">Айлық абонемент</div>
+              <h3>18 000 ₸</h3>
+              <p>Аптасына екі сабақ, құрал-жабдықты пайдалану және ай сайынғы ішкі турнир кіреді. Бірінші сынақ сабағы тегін.</p>
+              <a href="#contact" class="btn btn-primary py-3 px-4">Орын брондау</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="latest-news">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 title-section">
+            <h2 class="heading">Фото</h2>
+          </div>
+        </div>
+        <div class="row no-gutters">
+          <div class="col-md-4">
+            <img src="images/sadaq/training.jpg" alt="Садақпен жаттығу" class="gallery-img">
+          </div>
+          <div class="col-md-4">
+            <img src="images/sadaq/bow.jpg" alt="Дәстүрлі садақ" class="gallery-img">
+          </div>
+          <div class="col-md-4">
+            <img src="images/sadaq/portrait.jpg" alt="Садақшы портреті" class="gallery-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-band py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 mb-4 mb-lg-0">
+            <h2 class="mb-3">Балаңызды алғашқы сабаққа жазыңыз</h2>
+            <p class="mb-0">Қысқа кеңес алып, жасына сай топты таңдаңыз. Орын саны шектеулі: әр топта 12 оқушыдан артық болмайды.</p>
+          </div>
+          <div class="col-lg-5 text-lg-right">
+            <h3 class="mb-2">8 777 277 4364</h3>
+            <p class="mb-0">Жібек жолы, 166</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="brand-mark">Садақ Ату<span>дәстүрлі садақ мектебі</span></div>
+          </div>
+          <div class="col-md-6 text-md-right mt-3 mt-md-0">
+            <p class="mb-0">Copyright &copy; <script>document.write(new Date().getFullYear());</script> Садақ Ату. Барлық құқықтар қорғалған.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/jquery-3.3.1.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.sticky.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
